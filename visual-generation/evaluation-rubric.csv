@@ -1,0 +1,7 @@
+asset_id,identity_pass,environment_pass,brand_pass,fact_separation_pass,risk_pass,reviewer,review_date,notes
+airport-candidate-01,no,no,yes,yes,no,Codex visual review,2026-09-08,"The open carrier door flap extends beyond the carrier front onto the foreground floor. We rejected this staging because the exposed edge creates a potential obstruction; the approved composition has no similarly extended flap. White front socks separately conflict with the identity anchor. No text hallucination is visible."
+hotel-candidate-01,no,yes,yes,yes,yes,Codex visual review,2026-09-08,"Rejected: long ringed tail is not visible and the immutable identity set cannot be verified"
+airport-candidate-02,yes,yes,yes,yes,yes,Codex visual review,2026-09-08,"Approved after original-resolution inspection; realistic pet-height airport; text-free; full identity and carrier visible"
+hotel-candidate-02,no,yes,yes,yes,yes,Codex visual review,2026-09-08,"Rejected in Fix Round 1: white front socks conflict with the approved airport identity anchor's warm-gray front paws"
+hotel-candidate-03,yes,no,yes,yes,yes,User cross-scene review,2026-09-08,"Revoked after film assembly: the hotel reused the airport's frontal resting pose and did not communicate arrival exploration"
+hotel-candidate-04,yes,yes,yes,yes,yes,Codex visual review,2026-09-08,"Approved after original and 1920x1080 WebP inspection; distinct cautious emergence and blanket sniffing behavior; same face markings warm-gray paws carrier and coral zipper; no generated text"

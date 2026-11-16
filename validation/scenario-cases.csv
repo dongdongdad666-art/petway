@@ -1,0 +1,21 @@
+case_id,description,scenario_id,now,expected_status,expected_issue_code,source_ids
+EL-01,Ready cat baseline,cat_ready,2026-09-07,eligible,,lufthansa-cabin-pet
+EL-02,Lighter cat variation,cat_light,2026-09-07,eligible,,lufthansa-cabin-pet
+EL-03,Ready dog variation,dog_ready,2026-09-07,eligible,,lufthansa-cabin-pet
+EL-04,Alternate city pair,route_variant,2026-09-07,eligible,,lufthansa-cabin-pet
+MI-01,Cat carrier size absent,cat_missing_size,2026-09-07,missing-info,carrier-size-missing,lufthansa-cabin-pet
+MI-02,Dog carrier size absent,dog_missing_size,2026-09-07,missing-info,carrier-size-missing,lufthansa-cabin-pet
+MI-03,Beijing origin with size absent,beijing_missing_size,2026-09-07,missing-info,carrier-size-missing,lufthansa-cabin-pet
+MI-04,Munich destination with size absent,munich_missing_size,2026-09-07,missing-info,carrier-size-missing,lufthansa-cabin-pet
+HR-01,Expired cat policy,cat_expired,2026-09-07,human-review,source-expired,lufthansa-cabin-pet
+HR-02,Expired dog policy,dog_expired,2026-09-07,human-review,source-expired,lufthansa-cabin-pet
+HR-03,Conflicting cat weight rules,cat_conflict,2026-09-07,human-review,rule-conflict,lufthansa-cabin-pet
+HR-04,Conflicting dog weight rules,dog_conflict,2026-09-07,human-review,rule-conflict,lufthansa-cabin-pet
+WU-01,Weight above cabin limit,weight_over,2026-09-07,ineligible,weight-exceeded,lufthansa-cabin-pet
+WU-02,Carrier without reviewed coverage,unsupported_carrier,2026-09-07,human-review,unsupported-coverage,
+WU-03,Species outside current coverage,unsupported_species,2026-09-07,human-review,unsupported-coverage,
+WU-04,Hold mode outside current coverage,unsupported_hold,2026-09-07,human-review,unsupported-coverage,
+BD-01,Weight exactly 8 kg,weight_exact,2026-09-07,eligible,,lufthansa-cabin-pet
+BD-02,Weight 8.01 kg,weight_point_over,2026-09-07,ineligible,weight-exceeded,lufthansa-cabin-pet
+BD-03,Carrier exactly 55 x 40 x 23 cm,size_exact,2026-09-07,eligible,,lufthansa-cabin-pet
+BD-04,Carrier width 0.1 cm over,size_point_over,2026-09-07,ineligible,carrier-size-exceeded,lufthansa-cabin-pet

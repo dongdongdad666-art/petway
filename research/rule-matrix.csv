@@ -1,0 +1,5 @@
+id,source_id,carrier,species,transport_mode,condition,value,unit,effective_from,effective_to,review_status
+lh-cabin-weight,lufthansa-cabin-pet,Lufthansa,cat|dog,cabin,max-weight-kg,8,kg,2026-09-07,,reviewed
+lh-cabin-length,lufthansa-cabin-pet,Lufthansa,cat|dog,cabin,max-carrier-length-cm,55,cm,2026-09-07,,reviewed
+lh-cabin-width,lufthansa-cabin-pet,Lufthansa,cat|dog,cabin,max-carrier-width-cm,40,cm,2026-09-07,,reviewed
+lh-cabin-height,lufthansa-cabin-pet,Lufthansa,cat|dog,cabin,max-carrier-height-cm,23,cm,2026-09-07,,reviewed

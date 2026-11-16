@@ -1,0 +1,11 @@
+shot_id,start_sec,end_sec,source_type,source_path,is_simulation,label_visible,review_status
+S01,0,8,graphic-authoring,film/remotion/scenes/UncertaintyScene.tsx,no,no,approved
+S02,8,17,graphic-authoring,film/remotion/scenes/RulesScene.tsx,no,no,approved
+S03,17,27,prototype-capture,public/media/case-study/eligibility-ui.png,no,no,approved
+S04,27,36,graphic-authoring,film/remotion/scenes/TimelineScene.tsx,no,no,approved
+S05A,36,45,aigc-preview,public/media/generated/millet-airport-preview.webp,yes,yes,approved
+S05B,45,54,aigc-preview,public/media/generated/millet-hotel-preview.webp,yes,yes,approved
+S06,54,66,prototype-capture,public/media/case-study/sensory-ui.png,no,no,approved
+S07A,66,74,prototype-capture,public/media/case-study/admin-ui.png,no,no,approved
+S07B,74,78,graphic-authoring,film/remotion/scenes/GovernanceScene.tsx,no,no,approved
+
