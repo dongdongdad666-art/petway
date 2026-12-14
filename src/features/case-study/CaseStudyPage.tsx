@@ -8,7 +8,7 @@ export function CaseStudyPage() {
   return (
     <div className="case-page">
       <a className="skip-link" href="#case-main">跳到主要内容</a>
-      <header className="case-header"><a className="brand" href="/case-study">PETWAY <span>同行计划</span></a><a href="#chapters">阅读案例</a></header>
+      <header className="case-header"><a className="brand" href="/case-study">PETWAY <span>同行计划</span></a><nav aria-label="案例导航"><a href="#chapters">阅读案例</a><a href="/pawmemo">同行留念</a></nav></header>
       <main id="case-main" tabIndex={-1}>
         <p className="case-disclosure">{conceptDisclosure}</p>
         <section className="case-hero" aria-labelledby="case-title">
@@ -47,9 +47,18 @@ export function CaseStudyPage() {
             {chapter.id === 'prototype' && <div className="prototype-preview"><a href="/media/case-study/eligibility-ui.png"><img src="/media/case-study/eligibility-ui.png" width="1440" height="1079" alt="真实生产原型资格结果截图，条件与来源一起展示" loading="lazy" /></a><div id="interview" tabIndex={-1}><h3>面试演示入口</h3><p>从缺失运输包尺寸开始，补全资料并推进六步。再修改承运航司，观察解释和证据如何变化。</p><a href="/prototype">演示六步准备流程</a><a href="/admin?view=exceptions">查看异常队列</a><a href="/admin?view=aigc">查看生成评测</a><p>全部为可操作的本地演示。后台审核不写入政策台账，不代表生产环境发布。</p></div></div>}
             {chapter.id === 'validation' && <div className="validation-layout"><div><h3>测试尚未执行</h3><p>用户任务测试与专家评审尚未开展，受访者与专家样本均为 0。这里没有虚构的完成率、引语或专家认可。</p><p>拟议测试：请有带宠旅行经历的人独立判断一条结论的适用范围、处理尺寸缺失，并在断网后找到未解决事项。记录理解错误与任务路径。</p></div><div><h3>已经发生的自动化回归</h3><p>Other Air 无规则却被判为 eligible；修复后进入 human-review。材料低置信与身份不符也不能变成“官方审核通过”。</p><p>这些记录证明指定场景的代码行为，不能代替用户可用性研究或政策专业评审。</p></div></div>}
             {chapter.id === 'business' && <div className="business-plan"><ol><li><strong>试点边界</strong><p>设计假设：选择一个承运场景，先接入规则解释、准备时间线与人工咨询。需获得数据使用与运营协作条件。</p></li><li><strong>先衡量理解</strong><p>拟议指标：找到正确官方信息所需时间、关键步骤遗漏率、规则与人工审核一致率。尚未采集，没有目标值或改善比例。</p></li><li><strong>再判断扩展</strong><p>设计假设：记录来源维护、人审与生成返工成本，再决定是否增加航线和内容触点。减少重复咨询与提升转化均尚未验证。</p></li></ol><p>下一阶段的投入应优先用于真实任务测试、专业政策复核和信息维护责任的建立。生成图数量本身不代表服务价值。</p></div>}
-            <nav className="chapter-evidence" aria-label={`${chapter.title}的证据`}>{chapter.evidenceIds.map((id) => <a href={`#evidence-${id}`} key={id}>证据 / {id}</a>)}{chapter.sourceIds.map((id) => <a data-source-id={id} href="#evidence-sources" key={id}>来源 / {id}</a>)}{chapter.prototypeHref && <a href={chapter.prototypeHref}>进入对应产品界面 ↗</a>}</nav>
+            <nav className="chapter-evidence" aria-label={`${chapter.title}的证据`}>{chapter.evidenceIds.map((id) => <a href={`#evidence-${id}`} key={id}>证据 / {id}</a>)}{chapter.sourceIds.map((id) => <a data-source-id={id} href="#evidence-sources" key={id}>来源 / {id}</a>)}{chapter.prototypeHref && <a href={chapter.prototypeHref}>进入对应产品界面</a>}</nav>
           </section>)}</div>
         </div>
+        <aside className="case-keepsake" aria-labelledby="keepsake-title">
+          <img src="/media/pawmemo/10.png" loading="lazy" alt="打开的 PAWMEMO 纪念盒，里面有爪印和相册" width="1920" height="1088" />
+          <div>
+            <small>衍生概念　 /　 PAWMEMO</small>
+            <h2 id="keepsake-title">旅行结束了，留下什么？</h2>
+            <p>出发卡上写着目的地。回家以后，你可能更想记得，它第一次在陌生房间里安心睡着的样子。</p>
+            <a href="/pawmemo">打开同行纪念盒</a>
+          </div>
+        </aside>
         <EvidenceGallery />
       </main>
       <footer className="case-footer"><p>所有结论保留条件，所有预演保留边界。</p><a href="#case-main">返回项目开场</a><p>政策样例仅用于设计演示。实际旅行须以官方最新要求与专业判断为准，不构成官方批准、兽医建议或已签发文件。</p></footer>

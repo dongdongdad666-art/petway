@@ -38,7 +38,7 @@ describe('evidence-led case study', () => {
     for (const anchor of container.querySelectorAll('a')) {
       const href = anchor.getAttribute('href')!;
       if (href.startsWith('#')) expect(document.getElementById(href.slice(1)), href).not.toBeNull();
-      else if (!href.startsWith('https://') && !href.startsWith('/media/')) expect(['/prototype', '/admin', '/case-study', '/']).toContain(new URL(href, 'https://petway.test').pathname);
+      else if (!href.startsWith('https://') && !href.startsWith('/media/')) expect(['/prototype', '/admin', '/case-study', '/pawmemo', '/']).toContain(new URL(href, 'https://petway.test').pathname);
     }
     for (const source of container.querySelectorAll('[data-source-id]')) {
       expect(sources.some((record) => record.id === source.getAttribute('data-source-id'))).toBe(true);

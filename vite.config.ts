@@ -22,7 +22,7 @@ export default defineConfig({
     },
     workbox: {
       globPatterns: ['**/*.{html,js,css,webp,png}'],
-      globIgnores: ['**/icons/*.png'],
+      globIgnores: ['**/icons/*.png', '**/media/pawmemo/**'],
       navigateFallback: '/index.html',
     },
   })],
